@@ -1,0 +1,44 @@
+{
+    "accuracy": 0.5591184354214236,
+    "classification_report": {
+        "Fully remote": {
+            "precision": 0.5540819841543231,
+            "recall": 0.6346419412112843,
+            "f1-score": 0.591632183908046,
+            "support": 5069.0
+        },
+        "Hybrid (some remote, some in-person)": {
+            "precision": 0.5659714084837122,
+            "recall": 0.4826139088729017,
+            "f1-score": 0.5209793981231798,
+            "support": 5004.0
+        },
+        "accuracy": 0.5591184354214236,
+        "macro avg": {
+            "precision": 0.5600266963190177,
+            "recall": 0.5586279250420929,
+            "f1-score": 0.5563057910156128,
+            "support": 10073.0
+        },
+        "weighted avg": {
+            "precision": 0.5599883357223031,
+            "recall": 0.5591184354214236,
+            "f1-score": 0.5565337484799242,
+            "support": 10073.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            3217,
+            1852
+        ],
+        [
+            2589,
+            2415
+        ]
+    ],
+    "labels": [
+        "Fully remote",
+        "Hybrid (some remote, some in-person)"
+    ]
+}
